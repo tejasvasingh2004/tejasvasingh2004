@@ -23,10 +23,15 @@ In review: Meshery (3), undici (2), Prometheus and Jitsi Meet. [All my pull requ
 ### Things I built
 
 - **[NeuroFlow](https://github.com/tejasvasingh2004/Tejasva_BCI_Cognitive-state-aware-multi-agent-system)**: an AI workspace and coding-agent platform in TypeScript. It routes each request across 6 execution strategies and several LLM providers, and a run on a crashed worker resumes elsewhere without repeating model calls. The coding agent has 27 schema-validated tools, runs in Docker/gVisor sandboxes, and changes code only after a person approves the diff. [Live](https://tejasva-bci-cognitive-state-aware-m.vercel.app).
+- **[meetAI](https://github.com/Sahil1337/meet-ai)**: turns meeting transcripts into a project memory you can ask questions: who committed to what, what is blocked, and which decision contradicts an earlier one. Every answer cites the transcript lines it came from, and extraction runs on a self-hosted Qwen model with no external API. I'm building its database and retrieval layer: PostgreSQL with pgvector, and hybrid BM25 + vector search.
 - **[PetroTwin](https://github.com/tejasvasingh2004/indian_oil_limited_sih_2026)**: a well-to-surface digital twin for heavy-oil wells, built for Oil India's problem statement at Smart India Hackathon 2026. A 3D well model plus an optimizer for the steam cycle, pump plan and re-steam day. [Demo](https://indian-oil-limited-sih-2026.vercel.app).
+- **[Traycer-mini](https://github.com/tejasvasingh2004/Ai_clone-traycer_project-)**: a TypeScript CLI that turns a task description into a plan, generates the code with an LLM (OpenAI, Claude or Groq), and shows every change as a diff you approve file by file. Approved changes are then checked with the TypeScript compiler and ESLint.
+- **[CodeGuardian](https://github.com/tejasvasingh2004/Code_man)**: an OpenEnv environment that scores AI agents on code review. Each task (an off-by-one bug, a SQL injection, an async race condition) has three steps: find the issues, rate the risk, propose a fix. Each step is graded from 0 to 1. Includes an LLM agent that runs against it.
+- **[A database engine in Java](https://github.com/tejasvasingh2004/Database_Project)**: written from scratch, with typed table schemas, a B+ tree index on record IDs, JSON storage on disk, and transactions that roll back to a snapshot if any step fails. A Spring Boot REST API and a browser query console sit on top.
 
 ### Now and before
 
 - **Now:** building NeuroFlow, with open-source PRs in review at Meshery, undici and Prometheus. Open to AI and backend internships for summer 2027.
 - **Before:** research intern at MANIT Bhopal on BharatGen vision-language models (OCR and image-text pipelines for 21 Indian languages); backend and AI intern at InDhan Pay (Node.js, PostgreSQL, AWS SNS).
 - **Competitions:** Amazon ML Challenge 2026, All-India Rank 507 of 34,000+ teams. Finalist, Mastercard Code for Change 3.0.
+
