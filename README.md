@@ -4,21 +4,22 @@
 
 ### Open source
 
-7 merged pull requests in 7 upstream projects; 4 have already shipped in a release.
+8 merged pull requests in 8 upstream projects; 5 have already shipped in a release.
 
 Ordered by project size (GitHub stars, Dec 2026).
 
 | Project | Stars | What I fixed | Shipped in |
 |---|---|---|---|
 | [Prometheus](https://github.com/prometheus/prometheus) | 68k | OVHcloud service discovery silently dropped every VPS that had a keymap set, because the API sends a string where the code expected a list ([#20394](https://github.com/prometheus/prometheus/pull/20394)). | [v3.17.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) |
+| [Meshery](https://github.com/meshery/meshery) (CNCF) | 12.6k | The server panicked when a remote provider URL could not be parsed; it now returns an error instead ([#22833](https://github.com/meshery/meshery/pull/22833)). | merged |
 | [undici](https://github.com/nodejs/undici) (Node.js HTTP client) | 7.8k | The DNS interceptor docs described `maxTTL` and `maxItems` differently from what the code does; rewrote them to match ([#6175](https://github.com/nodejs/undici/pull/6175)). | [v8.14.1](https://github.com/nodejs/undici/releases/tag/v8.14.1) |
-| [Headlamp](https://github.com/kubernetes-sigs/headlamp) (Kubernetes SIGs) | 7.8k | Plugin and Azure CLI commands flashed console windows on Windows ([#8263](https://github.com/kubernetes-sigs/headlamp/pull/8263)). | merged |
+| [Headlamp](https://github.com/kubernetes-sigs/headlamp) (Kubernetes SIGs) | 7.8k | Plugin and Azure CLI commands flashed console windows on Windows ([#8263](https://github.com/kubernetes-sigs/headlamp/pull/8263)). | [v0.47.0](https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.47.0) |
 | [Tabularis](https://github.com/TabularisDB/tabularis) | 5.7k | The README generated for new plugins now states the minimum `just` version ([#1259](https://github.com/TabularisDB/tabularis/pull/1259)). | merged |
 | [ImprovedTube](https://github.com/code-charity/youtube) | 4.7k | Subtitle-language and auto-dubbing settings were lost when the YouTube player loaded late; they now retry until it is ready ([#4415](https://github.com/code-charity/youtube/pull/4415)). | [v4.2400](https://github.com/code-charity/youtube/releases/tag/v4.2400) |
 | [Reticle](https://github.com/reticlehq/reticle) | 1.4k | TanStack queries collided when part of the query key was an object ([#1833](https://github.com/reticlehq/reticle/pull/1833)). | merged |
 | [RUXAILAB](https://github.com/ruxailab/RUXAILAB) | 0.2k | Returning study participants were asked for consent a second time ([#2591](https://github.com/ruxailab/RUXAILAB/pull/2591)). | [v3.0.0-beta.2](https://github.com/ruxailab/RUXAILAB/releases/tag/v3.0.0-beta.2) |
 
-In review: Meshery (3), undici (2), Prometheus and Jitsi Meet. [All my pull requests](https://github.com/search?q=author%3Atejasvasingh2004+is%3Apr+-user%3Atejasvasingh2004+-repo%3Anachiketkale24-png%2FEduTrack+-repo%3Apunit363%2Findhan-git&type=pullrequests).
+In review: Prometheus (3), undici (3), Meshery (2), OpenTelemetry and Jitsi Meet. [All my pull requests](https://github.com/search?q=author%3Atejasvasingh2004+is%3Apr+-user%3Atejasvasingh2004+-repo%3Anachiketkale24-png%2FEduTrack+-repo%3Apunit363%2Findhan-git&type=pullrequests).
 
 ### Things I built
 
@@ -31,7 +32,7 @@ In review: Meshery (3), undici (2), Prometheus and Jitsi Meet. [All my pull requ
 
 ### Now and before
 
-- **Now:** building NeuroFlow, with open-source PRs in review at Meshery, undici and Prometheus. Open to AI and backend internships for summer 2027.
+- **Now:** building NeuroFlow, with open-source PRs in review at Prometheus, Meshery, undici and OpenTelemetry. Open to AI and backend internships for summer 2027.
 - **Before:** research intern at MANIT Bhopal on BharatGen vision-language models (OCR and image-text pipelines for 21 Indian languages); backend and AI intern at InDhan Pay (Node.js, PostgreSQL, AWS SNS).
 - **Competitions:** Amazon ML Challenge 2026, All-India Rank 507 of 34,000+ teams. Finalist, Mastercard Code for Change 3.0.
 
