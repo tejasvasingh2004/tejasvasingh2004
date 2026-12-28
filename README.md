@@ -1,6 +1,6 @@
 **Computer Engineering student at SGSITS Indore, class of 2028.** I build backend and AI-agent systems, and I fix bugs in the open-source tools I use.
 
-[portfolio](https://portfolio-iex3.vercel.app) · [linkedin](https://linkedin.com/in/tejasva-singh-chouhan-859bab31a) · [leetcode](https://leetcode.com/u/tejasvasingh44) · [NeuroFlow live](https://tejasva-bci-cognitive-state-aware-m.vercel.app)
+[portfolio](https://portfolio-iex3.vercel.app) · [linkedin](https://linkedin.com/in/tejasva-singh-chouhan-859bab31a) · [leetcode](https://leetcode.com/u/tejasvasingh44) · [NeuroFlow live](https://tejasva-bci-cognitive-state-aware-m.vercel.app) · ![Profile views](https://komarev.com/ghpvc/?username=tejasvasingh2004&label=profile%20views&color=0e75b6&style=flat)
 
 ### Open source
 
