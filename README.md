@@ -4,7 +4,7 @@
 
 ### Open source
 
-8 merged pull requests in 8 upstream projects; 5 have already shipped in a release.
+9 merged pull requests in 9 upstream projects; 5 have already shipped in a release.
 
 Ordered by project size (GitHub stars, Dec 2026).
 
@@ -16,10 +16,11 @@ Ordered by project size (GitHub stars, Dec 2026).
 | [Headlamp](https://github.com/kubernetes-sigs/headlamp) (Kubernetes SIGs) | 7.8k | Plugin and Azure CLI commands flashed console windows on Windows ([#8263](https://github.com/kubernetes-sigs/headlamp/pull/8263)). | [v0.47.0](https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.47.0) |
 | [Tabularis](https://github.com/TabularisDB/tabularis) | 5.7k | The README generated for new plugins now states the minimum `just` version ([#1259](https://github.com/TabularisDB/tabularis/pull/1259)). | merged |
 | [ImprovedTube](https://github.com/code-charity/youtube) | 4.7k | Subtitle-language and auto-dubbing settings were lost when the YouTube player loaded late; they now retry until it is ready ([#4415](https://github.com/code-charity/youtube/pull/4415)). | [v4.2400](https://github.com/code-charity/youtube/releases/tag/v4.2400) |
+| [Hover Zoom+](https://github.com/extesy/hoverzoom) (browser extension, 300k users) | 2.1k | Added GoComics support: hovering a comic strip or badge now shows the full-size image instead of nothing ([#1884](https://github.com/extesy/hoverzoom/pull/1884)). | merged |
 | [Reticle](https://github.com/reticlehq/reticle) | 1.4k | TanStack queries collided when part of the query key was an object ([#1833](https://github.com/reticlehq/reticle/pull/1833)). | merged |
 | [RUXAILAB](https://github.com/ruxailab/RUXAILAB) | 0.2k | Returning study participants were asked for consent a second time ([#2591](https://github.com/ruxailab/RUXAILAB/pull/2591)). | [v3.0.0-beta.2](https://github.com/ruxailab/RUXAILAB/releases/tag/v3.0.0-beta.2) |
 
-In review: undici (4), Prometheus (3), Meshery, OpenTelemetry and Jitsi Meet. [All my pull requests](https://github.com/search?q=author%3Atejasvasingh2004+is%3Apr+-user%3Atejasvasingh2004+-repo%3Anachiketkale24-png%2FEduTrack+-repo%3Apunit363%2Findhan-git&type=pullrequests).
+In review: Prometheus (4), undici (4), Perses (3), OpenCost (2), Headlamp, Meshery, Kyverno Chainsaw, Volcano, Cortex, OpenTelemetry and Jitsi Meet. [All my pull requests](https://github.com/search?q=author%3Atejasvasingh2004+is%3Apr+-user%3Atejasvasingh2004+-repo%3Anachiketkale24-png%2FEduTrack+-repo%3Apunit363%2Findhan-git&type=pullrequests).
 
 ### Things I built
 
