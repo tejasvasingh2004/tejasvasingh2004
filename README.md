@@ -4,18 +4,20 @@
 
 ### Open source
 
-9 merged pull requests in 9 upstream projects; 5 have already shipped in a release.
+11 merged pull requests in 11 upstream projects; 5 have already shipped in a release.
 
-Ordered by project size (GitHub stars, Dec 2026).
+Ordered by project size (GitHub stars, Jan 2027).
 
 | Project | Stars | What I fixed | Shipped in |
 |---|---|---|---|
-| [Prometheus](https://github.com/prometheus/prometheus) | 68k | OVHcloud service discovery silently dropped every VPS that had a keymap set, because the API sends a string where the code expected a list ([#20394](https://github.com/prometheus/prometheus/pull/20394)). | [v3.17.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) |
-| [Meshery](https://github.com/meshery/meshery) (CNCF) | 12.6k | The server panicked when a remote provider URL could not be parsed; it now returns an error instead ([#22833](https://github.com/meshery/meshery/pull/22833)). | merged |
-| [undici](https://github.com/nodejs/undici) (Node.js HTTP client) | 7.8k | The DNS interceptor docs described `maxTTL` and `maxItems` differently from what the code does; rewrote them to match ([#6175](https://github.com/nodejs/undici/pull/6175)). | [v8.14.1](https://github.com/nodejs/undici/releases/tag/v8.14.1) |
-| [Headlamp](https://github.com/kubernetes-sigs/headlamp) (Kubernetes SIGs) | 7.8k | Plugin and Azure CLI commands flashed console windows on Windows ([#8263](https://github.com/kubernetes-sigs/headlamp/pull/8263)). | [v0.47.0](https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.47.0) |
-| [Tabularis](https://github.com/TabularisDB/tabularis) | 5.7k | The README generated for new plugins now states the minimum `just` version ([#1259](https://github.com/TabularisDB/tabularis/pull/1259)). | merged |
-| [ImprovedTube](https://github.com/code-charity/youtube) | 4.7k | Subtitle-language and auto-dubbing settings were lost when the YouTube player loaded late; they now retry until it is ready ([#4415](https://github.com/code-charity/youtube/pull/4415)). | [v4.2400](https://github.com/code-charity/youtube/releases/tag/v4.2400) |
+| [Prometheus](https://github.com/prometheus/prometheus) | 69k | OVHcloud service discovery silently dropped every VPS that had a keymap set, because the API sends a string where the code expected a list ([#20394](https://github.com/prometheus/prometheus/pull/20394)). | [v3.17.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) |
+| [Meshery](https://github.com/meshery/meshery) (CNCF) | 12.9k | The server panicked when a remote provider URL could not be parsed; it now returns an error instead ([#22833](https://github.com/meshery/meshery/pull/22833)). | merged |
+| [Violentmonkey](https://github.com/violentmonkey/violentmonkey) (userscript manager) | 9.4k | Update schedules with a step after a single value, such as `5/15`, ran only at that value; they now repeat to the end of the range ([#2822](https://github.com/violentmonkey/violentmonkey/pull/2822)). | merged |
+| [undici](https://github.com/nodejs/undici) (Node.js HTTP client) | 7.9k | The DNS interceptor docs described `maxTTL` and `maxItems` differently from what the code does; rewrote them to match ([#6175](https://github.com/nodejs/undici/pull/6175)). | [v8.14.1](https://github.com/nodejs/undici/releases/tag/v8.14.1) |
+| [Headlamp](https://github.com/kubernetes-sigs/headlamp) (Kubernetes SIGs) | 7.9k | Plugin and Azure CLI commands flashed console windows on Windows ([#8263](https://github.com/kubernetes-sigs/headlamp/pull/8263)). | [v0.47.0](https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.47.0) |
+| [Stylus](https://github.com/openstyles/stylus) (user styles extension) | 7.1k | Custom sites containing `**` did not match the pages they should; `**` now works the same as `*` ([#2328](https://github.com/openstyles/stylus/pull/2328)). | merged |
+| [Tabularis](https://github.com/TabularisDB/tabularis) | 5.9k | The README generated for new plugins now states the minimum `just` version ([#1259](https://github.com/TabularisDB/tabularis/pull/1259)). | merged |
+| [ImprovedTube](https://github.com/code-charity/youtube) | 4.8k | Subtitle-language and auto-dubbing settings were lost when the YouTube player loaded late; they now retry until it is ready ([#4415](https://github.com/code-charity/youtube/pull/4415)). | [v4.2400](https://github.com/code-charity/youtube/releases/tag/v4.2400) |
 | [Hover Zoom+](https://github.com/extesy/hoverzoom) (browser extension, 300k users) | 2.1k | Added GoComics support: hovering a comic strip or badge now shows the full-size image instead of nothing ([#1884](https://github.com/extesy/hoverzoom/pull/1884)). | merged |
 | [Reticle](https://github.com/reticlehq/reticle) | 1.4k | TanStack queries collided when part of the query key was an object ([#1833](https://github.com/reticlehq/reticle/pull/1833)). | merged |
 | [RUXAILAB](https://github.com/ruxailab/RUXAILAB) | 0.2k | Returning study participants were asked for consent a second time ([#2591](https://github.com/ruxailab/RUXAILAB/pull/2591)). | [v3.0.0-beta.2](https://github.com/ruxailab/RUXAILAB/releases/tag/v3.0.0-beta.2) |
